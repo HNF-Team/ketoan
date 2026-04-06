@@ -1,0 +1,14 @@
+Package: exclusive
+Name: Theme Exclusive
+Description: Optional theme with tab submenus in left column. Main area is used for
+ various information depending on the module.
+Filename: exclusive-0.1-1
+Author: Joe Hunt
+Homepage: frontaccounting.com
+Maintenance: Tran Anh Phuong <trananhphuong83@gmail.com>
+Depends: 
+Type: theme
+Path: exclusive
+InstallPath: themes/exclusive
+Version: 0.1-1
+

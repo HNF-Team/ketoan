@@ -1,0 +1,12 @@
+Package: grayblue
+Name: Theme Grayblue
+Description: Div based optional theme
+Filename: grayblue-0.1-1
+Author: Ary Wibowo
+Homepage: notrinos.com
+Maintenance: Tran Anh Phuong <trananhphuong83@gmail.com>
+Depends: 
+Type: theme
+InstallPath: themes/grayblue
+Version: 0.1-1
+

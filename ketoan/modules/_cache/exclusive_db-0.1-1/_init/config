@@ -1,0 +1,13 @@
+Package: exclusive_db
+Name: Theme Exclusive for Dashboard
+Description: Optional theme with tab submenus in left column. Main area displays widgets defined in Dasboard module.
+Filename: exclusive_db-0.1-1
+Author: Joe Hunt
+Homepage: frontaccounting.com
+Maintenance: Tran Anh Phuong <trananhphuong83@gmail.com>
+Depends: 
+Type: theme
+Path: exclusive
+InstallPath: themes/exclusive_db
+Version: 0.1-1
+

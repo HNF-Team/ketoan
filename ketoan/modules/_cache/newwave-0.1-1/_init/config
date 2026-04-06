@@ -1,0 +1,12 @@
+Package: newwave
+Name: Theme Newwave
+Description: Div based optional theme
+Filename: newwave-0.1-1
+Author: Joe Hunt
+Homepage: frontaccounting.com
+Maintenance: Tran Anh Phuong <trananhphuong83@gmail.com>
+Depends: 
+Type: theme
+InstallPath: themes/newwave
+Version: 0.1-1
+

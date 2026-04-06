@@ -1,0 +1,14 @@
+Package: flatcolor2
+Version: 0.1-1
+Type: theme
+Name: Theme Flatcolor2
+Description: Optional Theme. Dynamic Vertical Menu.
+ Works execent in all browsers.
+ Fine in IOS. (one touch -> hover), (two touch -> click).
+ Ok in Android Tablets, smartphones.. (The click event has been converted to a Dashboard menu).
+Author: Joe Hunt <joe.hunt.consulting@gmail.com>
+Homepage: www.frontaccounting.com
+Maintenance: Tran Anh Phuong <trananhphuong83@gmail.com>
+InstallPath: themes/flatcolor2
+Filename: flatcolor2-0.1-1
+

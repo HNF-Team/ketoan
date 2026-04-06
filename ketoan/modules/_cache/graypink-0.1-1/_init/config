@@ -1,0 +1,12 @@
+Package: graypink
+Name: Theme Graypink
+Description: Div based optional theme
+Filename: graypink-0.1-1
+Author: Joe Hunt
+Homepage: frontaccounting.com
+Maintenance: Tran Anh Phuong <trananhphuong83@gmail.com>
+Depends: 
+Type: theme
+InstallPath: themes/graypink
+Version: 0.1-1
+

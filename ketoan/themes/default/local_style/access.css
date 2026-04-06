@@ -1,0 +1,63 @@
+#_page_body, .bottomBar {
+	border: 0;
+}
+#loginscreen {
+	background: #eef1f4;
+}
+.login {
+	width: 350px;
+	border: 1px solid #cfd6dd;
+	border-radius: 4px;
+	padding: 1em 0;
+	background-color: #fff;
+	box-shadow: 0 2px 8px rgba(31, 41, 51, 0.12);
+}
+.login_input {
+	text-align: center;
+}
+.login_input i {
+	margin-right: 1em;
+	color: #52606d;
+}
+.login td.tableheader {
+	line-height: 40px;
+	border: 1px solid #cfd6dd;
+	color: #1f2933;
+	background-color: #f5f7f9;
+}
+.login select, .login input[type=text], .login input[type=password] {
+	width: 225px;
+	box-sizing: border-box;
+	border: 0;
+	background-color: #fff;
+	outline: none;
+	font-size: 1.15em;
+	color: #1f2933;
+}
+.login input[type=password] {
+	width: 224px;
+}
+.login input[type=button], .login input[type=submit] {
+	background-color: #1f6fb2;
+	border: 0;
+	border-radius: 4px;
+	color: white;
+	font-size: 1.1em;
+	padding: 8px 16px;
+	margin: 4px 2px;
+	cursor: pointer;
+}
+.login input[type=button]:hover, .login input[type=submit]:hover {
+	background-color: #195f98;
+}
+.input_container {
+	background-color: #fff;
+	display: inline-block;
+	border: 1px solid #c1cad3;
+	padding: 2px 3px;
+	border-radius: 4px;
+}
+.input_container:focus-within {
+	border-color: #1f6fb2;
+	box-shadow: 0 0 0 1px #1f6fb2;
+}

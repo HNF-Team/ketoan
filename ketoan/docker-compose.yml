@@ -1,0 +1,41 @@
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: quanlyviet_mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpassword
+      MYSQL_DATABASE: quanlyviet
+      MYSQL_USER: quanlyviet
+      MYSQL_PASSWORD: quanlyviet123
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
+      timeout: 20s
+      retries: 10
+      start_period: 40s
+
+  php:
+    image: php:8.2-apache
+    container_name: quanlyviet_php
+    restart: unless-stopped
+    depends_on:
+      mysql:
+        condition: service_healthy
+    environment:
+      MYSQL_HOST: mysql
+      MYSQL_USER: quanlyviet
+      MYSQL_PASSWORD: quanlyviet123
+      MYSQL_DATABASE: quanlyviet
+    ports:
+      - "80:80"
+    volumes:
+      - .:/var/www/html
+    working_dir: /var/www/html
+    command: sh -c "a2enmod rewrite && apache2-foreground"
+
+volumes:
+  mysql_data:

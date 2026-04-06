@@ -1,0 +1,11 @@
+Package: anterp
+Name: Theme Anterp
+Description: Optional theme
+Filename: anterp-0.1-1
+Author: Lim Tee Chert <teechert@gmail.com>
+Maintenance: Tran Anh Phuong
+Homepage: http://www.anterp.com
+Depends: 
+Type: theme
+InstallPath: themes/anterp
+Version: 0.1-1

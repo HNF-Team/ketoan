@@ -1,0 +1,12 @@
+Package: graylime
+Name: Theme Graylime
+Description: Div based optional theme
+Filename: graylime-0.1-1
+Author: Joe Hunt
+Homepage: frontaccounting.com
+Maintenance: Tran Anh Phuong <trananhphuong83@gmail.com>
+Depends: 
+Type: theme
+InstallPath: themes/graylime
+Version: 0.1-1
+
